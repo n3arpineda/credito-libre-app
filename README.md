@@ -1,5 +1,8 @@
 # Crédito Libre
 
+> **Test version: it may have errors. Don't make important decisions based only on this app.**
+> **Versión de prueba: puede tener errores. No tomes decisiones importantes solo con esta app.**
+
 **English.** A free, bilingual tool to fix your credit on your own: no repair company, no fees. Open the app: https://n3arpineda.github.io/credito-libre-app/
 
 - This repository holds only the built app (`index.html`). There's no source code here.
